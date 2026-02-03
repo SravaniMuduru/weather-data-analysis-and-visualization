@@ -1,0 +1,8 @@
+date,city,temp,humidity,wind_speed,rainfall
+2023-01-01,Hyderabad,28,65,5.2,0
+2023-01-02,Hyderabad,27,60,4.8,1
+2023-01-03,Hyderabad,29,62,5.0,0
+2023-01-04,Hyderabad,30,58,4.5,0
+2023-01-05,Hyderabad,31,55,4.2,0
+2023-01-06,Hyderabad,29,63,5.1,2
+2023-01-07,Hyderabad,28,66,5.4,3
